@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="auth-card">
+    <h2>用户登录</h2>
+    <form method="post">
+        <label>用户名</label>
+        <input type="text" name="username" placeholder="请输入用户名" required>
+
+        <label>密码</label>
+        <input type="password" name="password" placeholder="请输入密码" required>
+
+        <button type="submit" class="btn-primary">登录</button>
+    </form>
+    <p class="switch-link">没有账号？<a href="{{ url_for('auth.register') }}">立即注册</a></p>
+</div>
+{% endblock %}

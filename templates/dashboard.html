@@ -1,0 +1,22 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="panel">
+    <div class="panel-head">
+        <div>
+            <h2>视频检测中心</h2>
+            <p>欢迎，{{ session.get('username') }}。上传视频后，系统将基于空间特征、时间特征、频域特征进行融合检测。</p>
+        </div>
+    </div>
+
+    <div class="upload-box">
+        <input type="file" id="videoInput" accept="video/*">
+        <button class="btn-primary" onclick="uploadVideo()">开始检测</button>
+    </div>
+
+    <div class="progress-wrap">
+        <div class="progress-bar" id="progressBar">0%</div>
+    </div>
+
+    <div id="resultBox" class="result-box hidden"></div>
+</div>
+{% endblock %}
